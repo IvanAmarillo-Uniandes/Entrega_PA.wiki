@@ -1,5 +1,5 @@
 Listado de Pros y Contras por Herramienta
 
-| Nombre Herramienta | Pro | Contra |
+| Nombre Herramienta | Pros | Contras |
 | ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | 
 | | | |
