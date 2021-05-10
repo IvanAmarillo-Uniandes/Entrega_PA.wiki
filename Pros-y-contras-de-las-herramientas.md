@@ -16,3 +16,4 @@ Listado de Pros y Contras por Herramienta
 |Kraken| |Poca documentación |
 |Kraken| |Ejecución más lenta en comparación con Cypress |
 |Kraken| |Instalación compleja y problemas de versiones |
+|Kraken| |Manejo de pruebas en entornos virtuales es muy lenta y pesada cuando hay muchas pruebas |
