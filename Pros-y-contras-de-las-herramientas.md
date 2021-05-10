@@ -1,19 +1,46 @@
-Listado de Pros y Contras por Herramienta
+<h3>Listado de Pros y Contras por Herramienta</h3><hr>
 
-| Nombre Herramienta | Pros | Contras |
-| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | 
-|Cypress |Curva de aprendizaje moderada | |
-|Cypress |Rápido en ejecución | |
-|Cypress |Cuenta con interfaz gráfica para tests | |
-|Cypress |estructura de archivos y dependencias ordenada y simple | |
-|Cypress | |Dificil cuadrar los tiempos de ejecución para garantizar que siempre encuentra el elemento |
-|Cypress | |Las pruebas fallan por timeout muy frecuente |
-|Kraken| Ejecución de pruebas en paralelo| |
-|Kraken| Utilización de usuarios| |
-|Kraken| Reporte de pruebas dinámico y detallado| |
-|Kraken| Ejecución visible para el usuario| |
-|Kraken| |Curva de aprendizaje alta |
-|Kraken| |Poca documentación |
-|Kraken| |Ejecución más lenta en comparación con Cypress |
-|Kraken| |Instalación compleja y problemas de versiones |
-|Kraken| |Manejo de pruebas en entornos virtuales es muy lenta y pesada cuando hay muchas pruebas |
+**Herramienta __ Cypress** <br>
+<table>
+  <tbody>
+     <tr>
+       <td colspn='2'>&nbsp;<strong><center>Pros </strong>&nbsp;</td>
+       <td>&nbsp;<strong>Contras </strong>&nbsp;</td> 
+    </tr>
+  </tbody>
+   <tr>
+       <td>
+            <li></li>Curva de aprendizaje moderada<br>
+            <li></li>Rápido en ejecución<br>
+            <li></li>Cuenta con interfaz gráfica para tests<br>
+            <li></li>Estructura de archivos y dependencias ordenada y simple<br>  
+       </td>
+       <td>
+          <li></li>Dificil cuadrar los tiempos de ejecución para garantizar que siempre encuentra el elemento<br>
+           <li></li> Las pruebas fallan por timeout muy frecuente<br>
+       </td>
+    </tr></table>
+
+**Herramienta __ Kraken**
+<table>
+  <tbody>
+     <tr>
+       <td colspn='2'>&nbsp;<strong><center>Pros </strong>&nbsp;</td>
+       <td>&nbsp;<strong>Contras </strong>&nbsp;</td> 
+    </tr>
+  </tbody>
+   <tr>
+       <td>
+          <li></li>Ejecución de pruebas en paralelo<br>
+          <li></li>Utilización de usuarios<br>
+          <li></li>Reporte de pruebas dinámico y detallado<br>
+          <li></li>Ejecución visible para el usuario<br>
+       </td>
+       <td>
+          <li></li>Curva de aprendizaje alta<br>
+          <li></li>Poca documentación<br>
+          <li></li>Ejecución más lenta en comparación con Cypress<br>
+          <li></li>Instalación compleja y problemas de versiones<br>
+          <li></li>Manejo de pruebas en entornos virtuales es muy lenta y pesada cuando hay muchas pruebas<br>
+       </td>
+    </tr></table>
