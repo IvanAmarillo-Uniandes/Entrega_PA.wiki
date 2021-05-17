@@ -10,17 +10,12 @@
   </tbody>
    <tr>
        <td>
-            <li></li>Curva de aprendizaje moderada<br>
-            <li></li>Rápido en ejecución<br>
-            <li></li>Cuenta con interfaz gráfica para tests<br>
-            <li></li>Estructura de archivos y dependencias ordenada y simple<br> 
-            <li></li>Fácil de instalar (No es necesario preocuparse por dependencias extras). <br> 
-            <li></li>Incluye un UI que permite administrar tus pruebas<br> 
+            <li></li>Reportes con mejor visualización<br>
        </td>
        <td>
-          <li></li>Dificil cuadrar los tiempos de ejecución para garantizar que siempre encuentra el elemento<br>
-          <li></li> Las pruebas fallan por timeout muy frecuente<br>
-          <li></li> Solo se puede probar en Chrome<br>
+          <li></li>No se puede modificar los reportes como en resemble<br>
+          <li></li>Curva de aprendizaje un poco alta<br>
+          <li></li>Arquitectura un poco confusa<br>
        </td>
     </tr></table>
 
