@@ -38,9 +38,8 @@
             <li></li>Se pueden generar reportes modificables<br>
             <li></li>Permite la selección de archivos de la manera que uno especifique<br>
             <li></li>Estructura de archivos simple<br> 
-            <li></li>Fácil de instalar (No es necesario preocuparse por dependencias extras). <br> 
+            <li></li>Fácil de instalar (No es necesario preocuparse por dependencias extras).<br> 
             <li></li>Pueden configurarse para los navegadores deseados<br> 
- 
        </td>
        <td>
           <li></li>Puede indicar cambios que no son relevantes en las pruebas<br>
