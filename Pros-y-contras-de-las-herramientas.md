@@ -1,5 +1,5 @@
 <h3>Listado de Pros y Contras por Herramienta</h3><hr>
-**Herramienta __ Backstop** <br>
+**Herramienta __ Backstop** 
 <table>
   <tbody>
      <tr>
@@ -22,7 +22,7 @@
           <li></li> Solo se puede probar en Chrome<br>
        </td>
     </tr></table>
-**Herramienta __ Resemble** <br>
+**Herramienta __ Resemble** 
 <table>
   <tbody>
      <tr>
@@ -45,7 +45,7 @@
           <li></li> Solo se puede probar en Chrome<br>
        </td>
     </tr></table>
-**Herramienta __ Cypress** <br>
+**Herramienta __ Cypress** 
 <table>
   <tbody>
      <tr>
