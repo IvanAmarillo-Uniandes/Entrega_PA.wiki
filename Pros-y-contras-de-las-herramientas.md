@@ -35,16 +35,17 @@
    <tr>
        <td>
             <li></li>Curva de aprendizaje moderada<br>
-            <li></li>Rápido en ejecución<br>
-            <li></li>Cuenta con interfaz gráfica para tests<br>
-            <li></li>Estructura de archivos y dependencias ordenada y simple<br> 
+            <li></li>Se pueden generar reportes modificables<br>
+            <li></li>Permite la selección de archivos de la manera que uno especifique<br>
+            <li></li>Estructura de archivos simple<br> 
             <li></li>Fácil de instalar (No es necesario preocuparse por dependencias extras). <br> 
-            <li></li>Incluye un UI que permite administrar tus pruebas<br> 
+            <li></li>Pueden configurarse para los navegadores deseados<br> 
+ 
        </td>
        <td>
-          <li></li>Dificil cuadrar los tiempos de ejecución para garantizar que siempre encuentra el elemento<br>
-          <li></li> Las pruebas fallan por timeout muy frecuente<br>
-          <li></li> Solo se puede probar en Chrome<br>
+          <li></li>Puede indicar cambios que no son relevantes en las pruebas<br>
+          <li></li>El pintado de la comparación de imágenes es confuso y se sobrepone en la imagen <br>
+          <li></li>Los datos retornados proporcionan información pero no al nivel que se esperaba<br>
        </td>
     </tr></table>
 
