@@ -1,5 +1,50 @@
 <h3>Listado de Pros y Contras por Herramienta</h3><hr>
-
+**Herramienta __ Backstop** <br>
+<table>
+  <tbody>
+     <tr>
+       <td colspn='2'>&nbsp;<strong><center>Pros </strong>&nbsp;</td>
+       <td>&nbsp;<strong>Contras </strong>&nbsp;</td> 
+    </tr>
+  </tbody>
+   <tr>
+       <td>
+            <li></li>Curva de aprendizaje moderada<br>
+            <li></li>Rápido en ejecución<br>
+            <li></li>Cuenta con interfaz gráfica para tests<br>
+            <li></li>Estructura de archivos y dependencias ordenada y simple<br> 
+            <li></li>Fácil de instalar (No es necesario preocuparse por dependencias extras). <br> 
+            <li></li>Incluye un UI que permite administrar tus pruebas<br> 
+       </td>
+       <td>
+          <li></li>Dificil cuadrar los tiempos de ejecución para garantizar que siempre encuentra el elemento<br>
+          <li></li> Las pruebas fallan por timeout muy frecuente<br>
+          <li></li> Solo se puede probar en Chrome<br>
+       </td>
+    </tr></table>
+**Herramienta __ Resemble** <br>
+<table>
+  <tbody>
+     <tr>
+       <td colspn='2'>&nbsp;<strong><center>Pros </strong>&nbsp;</td>
+       <td>&nbsp;<strong>Contras </strong>&nbsp;</td> 
+    </tr>
+  </tbody>
+   <tr>
+       <td>
+            <li></li>Curva de aprendizaje moderada<br>
+            <li></li>Rápido en ejecución<br>
+            <li></li>Cuenta con interfaz gráfica para tests<br>
+            <li></li>Estructura de archivos y dependencias ordenada y simple<br> 
+            <li></li>Fácil de instalar (No es necesario preocuparse por dependencias extras). <br> 
+            <li></li>Incluye un UI que permite administrar tus pruebas<br> 
+       </td>
+       <td>
+          <li></li>Dificil cuadrar los tiempos de ejecución para garantizar que siempre encuentra el elemento<br>
+          <li></li> Las pruebas fallan por timeout muy frecuente<br>
+          <li></li> Solo se puede probar en Chrome<br>
+       </td>
+    </tr></table>
 **Herramienta __ Cypress** <br>
 <table>
   <tbody>
